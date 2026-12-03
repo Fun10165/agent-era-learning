@@ -1,0 +1,6 @@
+# Internal research working drafts (contains local path notes & sanitization checklist; keep out of public git)
+research/
+
+# macOS & editor noise
+.DS_Store
+*.swp
